@@ -1,0 +1,9 @@
+{
+    "name": "booking-app",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Консольний застосунок обліку бронювань",
+    "scripts": {
+        "start": "node src/main.js"
+    }
+}
